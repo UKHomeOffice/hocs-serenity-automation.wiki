@@ -9,4 +9,4 @@
 * [Running tests](https://github.com/UKHomeOffice/hocs-serenity-automation/wiki/Running-Tests)
   * [Running tests against an environment](https://github.com/UKHomeOffice/hocs-serenity-automation/wiki/Running-tests-against-a-specific-environment)
   * [Running tests locally](https://github.com/UKHomeOffice/hocs-serenity-automation/wiki/Running-Tests-Locally)
-* [Working with WebElements](https://github.com/UKHomeOffice/hocs-serenity-automation/wiki/Working-with-web-elements)
+* [Working with WebElements](https://github.com/UKHomeOffice/hocs-serenity-automation/wiki/Working-with-elements)
