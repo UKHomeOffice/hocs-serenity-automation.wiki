@@ -5,7 +5,6 @@
   * [Step definitions](https://github.com/UKHomeOffice/hocs-serenity-automation/wiki/Step-Definitions)
   * [Assertions](https://github.com/UKHomeOffice/hocs-serenity-automation/wiki/Assertions)
   * [Using driver inside StepDefs and Pages](https://github.com/UKHomeOffice/hocs-serenity-automation/wiki/Using-Driver-inside-Step-Defs-and-Page)
-* [API helper setup and use](https://github.com/UKHomeOffice/hocs-serenity-automation/wiki/API-Helper-Setup-and-Use)
 * [Cucumber tagging](https://github.com/UKHomeOffice/hocs-serenity-automation/wiki/Cucumber-Tagging-Structure)
 * [Running tests](https://github.com/UKHomeOffice/hocs-serenity-automation/wiki/Running-Tests)
   * [Running tests against an environment](https://github.com/UKHomeOffice/hocs-serenity-automation/wiki/Running-tests-against-a-specific-environment)
