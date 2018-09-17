@@ -1,6 +1,5 @@
 Welcome to the Hocs-Serenity-Automation wiki!
 
-* [Home](https://github.com/UKHomeOffice/hocs-serenity-automation/wiki)
 * [Code standards](https://github.com/UKHomeOffice/hocs-serenity-automation/wiki/Code-Standards)
   * [Selectors](https://github.com/UKHomeOffice/hocs-serenity-automation/wiki/Selectors)
   * [Methods](https://github.com/UKHomeOffice/hocs-serenity-automation/wiki/Methods)
