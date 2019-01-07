@@ -189,3 +189,8 @@ Use these methods, which can take multiple strings, if several possible texts ma
 Use this method, which can take multiple by selectors, if you need to wait for one of several possible elements to appear:
 
 `waitForAnyRenderedElementOf(By.id("color"), By.id("taste"), By.id("sound"));`
+
+
+### Further Resources
+http://thucydides.info/docs/thucydides/_working_with_web_elements.html
+
