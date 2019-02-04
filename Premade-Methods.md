@@ -1,5 +1,0 @@
-# Entering Dates
-
-### Prerequisites
-
-> fefaeaf
