@@ -11,4 +11,4 @@
   * [Running tests locally](https://github.com/UKHomeOffice/hocs-serenity-automation/wiki/Running-Tests-Locally)
 * [Working with WebElements](https://github.com/UKHomeOffice/hocs-serenity-automation/wiki/Working-with-elements)
 * [Premade Methods](https://github.com/UKHomeOffice/hocs-serenity-automation/wiki/Useful-Home)
-  * [caseReference](https://github.com/UKHomeOffice/hocs-serenity-automation/wiki/Useful-Methods)
+  * [caseReference](https://github.com/UKHomeOffice/hocs-serenity-automation/wiki/Reusable-Methods)
