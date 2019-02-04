@@ -3,6 +3,7 @@
 ### Prerequisites
 
 `import static net.serenitybdd.core.Serenity.setSessionVariable;`
+
 `import static net.serenitybdd.core.Serenity.sessionVariableCalled;`
 
 ### Implementation
