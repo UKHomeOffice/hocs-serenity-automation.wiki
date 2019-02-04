@@ -10,4 +10,4 @@
   * [Running tests against an environment](https://github.com/UKHomeOffice/hocs-serenity-automation/wiki/Running-tests-against-a-specific-environment)
   * [Running tests locally](https://github.com/UKHomeOffice/hocs-serenity-automation/wiki/Running-Tests-Locally)
 * [Working with WebElements](https://github.com/UKHomeOffice/hocs-serenity-automation/wiki/Working-with-elements)
-* [Useful Methods](https://github.com/UKHomeOffice/hocs-serenity-automation/wiki)
+* [Useful Methods](https://github.com/UKHomeOffice/hocs-serenity-automation/wiki/Useful-Methods)
