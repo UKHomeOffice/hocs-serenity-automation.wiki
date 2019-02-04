@@ -25,7 +25,7 @@ In order to capture the caseReference number of this case so we can refer to it 
     }
 ```
 
-Then later when we are on the workstack pages either for a team or for the current user's workstack we can find the case we created using the `caseReference` as text to guide selenium to the link by inputting `caseReference` into a premade xpath.
+Then later when we are on the workstack pages either for a team or for the current user's workstack we can find the case we created using the `caseReference` as text to guide selenium to the link by inputting `caseReference` into a premade xpath.  
 
 ```
     public void selectCaseReferenceNumberViaXpath() {
@@ -36,4 +36,18 @@ Then later when we are on the workstack pages either for a team or for the curre
         System.out.println(thisReference);
         thisReference.click();
     }
+```
+
+Be aware that as this is not a `WebElementFacade` object from Serenity, and instead a `WebElement` object from Selenium, as such some of the features of Serenity are not possible with this object type. 
+
+
+
+Alternatively if you need the caseReference for another reason eg an assertion you can assign it to a string variable
+
+```
+   public String activeCaseReference() {
+      String thisReference =
+           sessionVariableCalled("caseReference").toString; 
+      
+      return thisReference
 ```
