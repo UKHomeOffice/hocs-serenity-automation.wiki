@@ -1,4 +1,4 @@
-# Prebuilt Methods Home
+# Premade Methods Home
 
 These pages contain methods already included in the Serenity BDD test pack.
 
