@@ -50,6 +50,7 @@ Alternatively if you need the caseReference for another reason eg an assertion y
            sessionVariableCalled("caseReference").toString; 
       
       return thisReference;
+   }
 ```
 
 
