@@ -49,5 +49,5 @@ Alternatively if you need the caseReference for another reason eg an assertion y
       String thisReference =
            sessionVariableCalled("caseReference").toString; 
       
-      return thisReference
+      return thisReference;
 ```
